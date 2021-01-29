@@ -6,7 +6,7 @@ Balloon string is a decoration block for people to use with a balloon.
 
 ## Crafting
 You can craft a balloon string with three string.
-(insert recipe picture)
+![balloon string recipe](https://github.com/PumpkinBear111/wikipics/blob/main/balloonstringrecipe.png?raw=true)
 
 ## Breaking
 You can break a balloon string with any tool instantly. It will drop itself when broken.
