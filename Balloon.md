@@ -5,7 +5,7 @@
 Balloons are blocks that look like a heart shaped balloon. They are for decoration.
 
 ## Crafting
-You can obtain a balloon by crafting them, or by breaking one that someone has previously placed.
+You can craft a balloon like this:
 ![Crafting Recipe](https://raw.githubusercontent.com/PumpkinBear111/wikipics/main/ballooncraft.png)
 
 ## Breaking
