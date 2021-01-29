@@ -6,6 +6,7 @@ Balloons are blocks that look like a heart shaped balloon. They are for decorati
 
 ## Crafting
 You can craft a balloon like this:
+
 ![Crafting Recipe](https://raw.githubusercontent.com/PumpkinBear111/wikipics/main/ballooncraft.png)
 
 ## Breaking
