@@ -2,7 +2,7 @@
 
 (insert image of balloon here)
 
-Balloons are blocks that look like a heart shaped balloon. They are for decoration.!
+Balloons are blocks that look like a heart shaped balloon. They are for decoration.
 
 ## Crafting
 You can obtain a balloon by crafting them, or by breaking one that someone has previously placed.
